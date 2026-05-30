@@ -1,0 +1,11 @@
+services:
+  database:
+    image: postgres:18
+    restart: always
+    environment:
+      - POSTGRES_PASSWORD=postgres
+    volumes:
+       - ./sql:/docker-entrypoint-initdb.d/
+    ports:
+      - "5432:5432"
+

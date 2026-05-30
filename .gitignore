@@ -1,0 +1,11 @@
+.idea/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dados grandes (não versionados)
+xml/*
+!xml/README.md
+sql/
+console.sql
+tree.txt
