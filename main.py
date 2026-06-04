@@ -12,15 +12,18 @@ item_files = [
     "xml/Items.xml"
 ]
 
-client_string_files = [
+item_client_string_files = [
     "xml/client_strings_item.xml",
     "xml/client_strings_item2.xml",
+]
+
+monster_client_string_files = [
     "xml/client_strings_monster.xml",
-    "xml/client_strings_npc.xml"
+    "xml/client_strings_npc.xml",
 ]
 
 monster_files = [
-    "xml/npcs_monsters.xml",
+    "xml/npcs.xml",
 ]
 
 common_drop_files = [
@@ -71,12 +74,12 @@ def to_sql(items, definition, sql_name, name_i18n_lookup=None):
 
 
 def items_to_sql(items, sql_name="sql/00-item.sql"):
-    lookup = load_name_i18n_lookup(client_string_files)
+    lookup = load_name_i18n_lookup(item_client_string_files)
     to_sql(items, Item, sql_name, name_i18n_lookup=lookup)
 
 
 def monsters_to_sql(items, sql_name="sql/01-monster.sql"):
-    lookup = load_name_i18n_lookup(client_string_files)
+    lookup = load_name_i18n_lookup(monster_client_string_files)
     to_sql(items, Monster, sql_name, name_i18n_lookup=lookup)
 
 

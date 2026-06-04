@@ -7,12 +7,12 @@ Coloque os arquivos de dados do cliente Aion nesta pasta. Eles **não** são ver
 | Arquivo | Uso |
 |---------|-----|
 | `Items.xml` | Definições de itens |
-| `npcs_monsters.xml` | Definições de monstros e drops comuns |
+| `npcs.xml` | Definições de NPCs/monstros e drops comuns |
 | `CommonDropItems.xml` | Itens associados a cada common drop |
 | `client_strings_item.xml` | Nomes/descrições de itens (i18n) |
 | `client_strings_item2.xml` | Nomes/descrições de itens — parte 2 (i18n) |
-| `client_strings_monster.xml` | Nomes de monstros (i18n) |
-| `client_strings_npc.xml` | Nomes de NPCs (i18n) |
+| `client_strings_monster.xml` | Nomes i18n — catálogo de NPCs (parte 1) |
+| `client_strings_npc.xml` | Nomes i18n — catálogo de NPCs (parte 2) |
 
 ## Como obter
 
